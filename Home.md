@@ -13,3 +13,9 @@ Welcome to the gooreplacer wiki!
 - https://platform.twitter.com/widgets.js
 - https://fonts.googleapis.com/css?family=Open+Sans	
 - http://fonts.googleapis.com/css?family=Open+Sans	
+
+## 支持的协议
+
+- https://developer.chrome.com/extensions/webRequest
+
+> The webRequest API only exposes requests that the extension has permission to see, given its host permissions. Moreover, only the following schemes are accessible: http://, https://, ftp://, file://, ws:// (since Chrome 58), wss:// (since Chrome 58), or chrome-extension://. 
